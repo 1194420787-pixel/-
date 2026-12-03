@@ -1,0 +1,89 @@
+{
+  "古兰": {
+    "npc": "gulan",
+    "forms": {
+      "normal": {
+        "special": "reprimand",
+        "cue": "训诫，开口指出失误"
+      },
+      "fallen": {
+        "special": "cold_smile",
+        "cue": "冷笑，单侧嘴角上扬"
+      }
+    }
+  },
+  "妮丝": {
+    "npc": "nise",
+    "forms": {
+      "normal": {
+        "special": "smirk",
+        "cue": "得意坏笑"
+      },
+      "fallen": {
+        "special": "taunt",
+        "cue": "眨单眼的戏谑挑衅"
+      }
+    }
+  },
+  "伊丝娜": {
+    "npc": "isna",
+    "forms": {
+      "normal": {
+        "special": "alert",
+        "cue": "侧耳警戒"
+      },
+      "fallen": {
+        "special": "fang_warning",
+        "cue": "龇牙警告"
+      }
+    }
+  },
+  "奥萝拉": {
+    "npc": "aurora",
+    "forms": {
+      "normal": {
+        "special": "forced_smile",
+        "cue": "勉强维持笑容"
+      },
+      "maid": {
+        "special": "forced_smile",
+        "cue": "勉强维持笑容"
+      },
+      "fallen": {
+        "special": "downcast_smile",
+        "cue": "从容地垂眸浅笑"
+      }
+    }
+  },
+  "艾琳": {
+    "npc": "eileen",
+    "forms": {
+      "normal": {
+        "special": "questioning",
+        "cue": "挑眉质询"
+      },
+      "fallen": {
+        "special": "vacant",
+        "cue": "目光游离，短暂失神"
+      }
+    }
+  },
+  "塞西莉亚": {
+    "npc": "cecilia",
+    "forms": {
+      "normal": {
+        "special": "prayer",
+        "cue": "合眼低声祷告"
+      }
+    }
+  },
+  "神秘人": {
+    "npc": "mystery_person",
+    "faces": [
+      "neutral",
+      "smile",
+      "surprise"
+    ],
+    "promptLine": "神秘人仅使用以下表情：neutral（平淡）、smile（轻笑）、surprise（惊讶）。"
+  }
+}
